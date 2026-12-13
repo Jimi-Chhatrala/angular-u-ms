@@ -5,3 +5,60 @@ Completed
 - 3
 - 4
 - 5
+------------------------------------------------------------------------------------
+Things i learned in 5:
+
+branch: 5-creating-a-new-angular-project
+
+```
+ng new first-angular-app
+```
+------------------------------------------------------------------------------------
+
+- 6
+------------------------------------------------------------------------------------
+Things i learned in 6:
+
+Search for the angular vs code extensions, and install Angular Language Service.
+
+```
+npm start
+```
+------------------------------------------------------------------------------------
+
+- 7
+------------------------------------------------------------------------------------
+Things i learned in 7:
+
+Angular concepts:
+- Components
+- Directives
+- Pipes
+- Services & DI (Dependency Injection)
+- Change detection
+- HTTP
+- Forms
+- Routing
+------------------------------------------------------------------------------------
+
+- 9
+------------------------------------------------------------------------------------
+Things i learned in 9:
+
+Angular essentials:
+- Understanding Angular Project Structure
+- Working with Components
+- Handling User Events
+- Rendering & Updating Dynamic UI Content
+------------------------------------------------------------------------------------
+
+- 10
+------------------------------------------------------------------------------------
+Things i learned in 10:
+
+Install angular dependencies:
+```
+npm install
+```
+Running 'npm start' will run 'ng serve'
+------------------------------------------------------------------------------------
