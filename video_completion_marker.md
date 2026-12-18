@@ -74,3 +74,16 @@ branch: 12-creating-a-first-custom-component
 - 14
 - 15
 - 16
+- 17
+------------------------------------------------------------------------------------
+Things i learned in 17:
+
+branch: 17-managing-and-creating-components-with-the-angular-cli
+```
+ng generate component UserComp
+```
+short way
+```
+ng g c UserComp
+```
+------------------------------------------------------------------------------------

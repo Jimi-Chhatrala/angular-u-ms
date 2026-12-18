@@ -1,5 +1,5 @@
 import { Component, signal } from '@angular/core';
-import { HeaderComp } from './header-comp';
+import { HeaderComp } from './header-comp/header-comp';
 
 @Component({
   imports: [HeaderComp],
