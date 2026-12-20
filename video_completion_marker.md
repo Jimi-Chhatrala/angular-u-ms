@@ -87,3 +87,19 @@ short way
 ng g c UserComp
 ```
 ------------------------------------------------------------------------------------
+
+- 18
+------------------------------------------------------------------------------------
+Things i learned in 18:
+
+branch: 18-styling-and-using-our-next-custom-component
+
+We can write Angular component:
+```
+<app-header></app-header>
+```
+like this also:
+```
+<app-header />
+```
+------------------------------------------------------------------------------------
