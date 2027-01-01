@@ -130,3 +130,14 @@ Things i learned in 27:
 
 Branch: 28-introducing-signals
 ------------------------------------------------------------------------------------
+
+- 29
+- 30
+- 31
+------------------------------------------------------------------------------------
+Things i learned in 31:
+
+@Input() decorator has optional parameters, and one of that parameter is required.
+@Input({ required: true })
+this makes calling component show error for requirment to pass that parameter.
+------------------------------------------------------------------------------------
